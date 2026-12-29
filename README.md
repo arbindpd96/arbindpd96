@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://arbindprasad.dev"><img src="https://img.shields.io/badge/Portfolio-arbindprasad.dev-333333?style=for-the-badge&labelColor=111111&logo=googlechrome&logoColor=white" alt="Portfolio: arbindprasad.dev"></a>
   <a href="https://arbindprasad.dev/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-read_it-333333?style=for-the-badge&labelColor=111111&logo=readme&logoColor=white" alt="Read the résumé"></a>
-  <a href="https://www.linkedin.com/in/arbind-prasad"><img src="https://img.shields.io/badge/LinkedIn-arbind--prasad-333333?style=for-the-badge&labelColor=111111" alt="LinkedIn: arbind-prasad"></a>
+  <a href="https://www.linkedin.com/in/arbind-prasad-dev"><img src="https://img.shields.io/badge/LinkedIn-arbind--prasad--dev-333333?style=for-the-badge&labelColor=111111" alt="LinkedIn: arbind-prasad-dev"></a>
   <a href="mailto:arbindprasad096@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-333333?style=for-the-badge&labelColor=111111&logo=gmail&logoColor=white" alt="Email Arbind"></a>
 </p>
 
@@ -56,4 +56,4 @@ claude mcp add --transport http arbind-prasad https://arbindprasad.dev/mcp
 
 Forward Deployed Engineer · Founding Engineer · AI / LLM Engineer · AI Architect · Solution Architect · Tech Lead · Engineering Manager
 
-**Let's talk:** [arbindprasad096@gmail.com](mailto:arbindprasad096@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arbind-prasad)
+**Let's talk:** [arbindprasad096@gmail.com](mailto:arbindprasad096@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arbind-prasad-dev)
