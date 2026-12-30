@@ -42,7 +42,7 @@ More on the [projects page](https://arbindprasad.dev/projects).
 The résumé is also an MCP server. Add it to Claude Code and ask about my work:
 
 ```bash
-claude mcp add --transport http arbind-prasad https://arbindprasad.dev/mcp
+claude mcp add --transport http arbinds-city https://arbindprasad.dev/mcp
 ```
 
 ## Stack
